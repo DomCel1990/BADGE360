@@ -1,0 +1,27 @@
+<table>
+  <thead>
+    <tr>
+
+      <th>Tipoloogia</th>
+      <th>Categorya</th>
+      <th>Date</th>
+      <th>Amount</th>
+      <th>Azioni</th>
+
+    </tr>
+  </thead>
+
+  <tbody>
+    @for (element of data; track $index) {
+    <tr>
+
+      <td>{{element.type}}</td>
+      <td>{{element.category}}</td>
+      <td>{{element.date}}</td>
+      <td>{{element.amount}}</td>
+
+      <td><button (click)="onDelete(element.idPie)">Delete</button> <button (click)="onDelete(element.idPie)">Modifica</button></td>
+    </tr>
+    }
+  </tbody>
+</table>

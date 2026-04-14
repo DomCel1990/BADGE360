@@ -1,0 +1,40 @@
+<form [formGroup]="form" (ngSubmit)="onSubmit()">
+  
+    <div class="container-input">
+    <label for="type">Type</label>
+
+    <select id="type" formControlName="type">
+      <option value="" disabled selected>Seleziona un tipo...</option>
+      @for (t of type; track $index) {
+      <option [value]="t">{{t}}</option>
+      }
+    </select>
+  </div>
+
+  <div class="container-input">
+    <label for="category">Category</label>
+    <select id="category" formControlName="category">
+      <option value="" disabled selected>Seleziona un tipo...</option>
+      @for (cat of category; track $index) {
+      <option [value]="cat">{{cat}}</option>
+      }
+    </select>
+  </div>
+
+  <div class="container-input">
+    <label for="date">Date</label>
+    <input id="date" type="date" formControlName="date" />
+  </div>
+
+  <div class="container-input">
+    <label for="description">Description</label>
+    <input id="description" type="text" formControlName="description" />
+  </div>
+
+  <div class="container-input">
+    <label for="amount">Amount</label>
+    <input id="amount" type="number" formControlName="amount" />
+  </div>
+
+  <button class="botton-primary" type="submit">OK</button>
+</form>

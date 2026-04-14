@@ -1,0 +1,14 @@
+.card-container {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.card {
+  display: flex;
+  flex: 1;
+  min-width: 370px;
+  box-sizing: border-box;
+}

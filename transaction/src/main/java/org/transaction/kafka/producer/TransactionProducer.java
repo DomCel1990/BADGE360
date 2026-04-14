@@ -19,6 +19,6 @@ public class TransactionProducer {
         emitter.send(transaction);
 
         System.out.println("transaction" + transaction.getCategory());
-
     }
+
 }

@@ -1,0 +1,11 @@
+<div class="card-wrapper">
+  <span class="card-title">{{ resultDataElement.description }}</span>
+  <span
+    class="card-value"
+    [ngStyle]="{'color': resultDataElement.value > 0 ? '#4b894b' : '#bd1717'}"
+    >{{ resultDataElement.value | currency: 'EUR' }}
+    <span style="font-size: 14px; color: black;"
+      >{{resultDataElement.variation | percent}}</span
+    ></span
+  >
+</div>

@@ -1,0 +1,12 @@
+<form [formGroup]="form" (ngSubmit)="onSumit()">
+  <div class="container-input">
+    <label for="starDate">Start Data</label>
+    <input id="starDate" type="date" formControlName="starDate" />
+  </div>
+  <div class="container-input">
+    <label for="andDate">And Date</label>
+    <input id="andDate" type="date" formControlName="andDate" />
+  </div>
+
+  <button class="botton-primary" type="submit">OK</button>
+</form>

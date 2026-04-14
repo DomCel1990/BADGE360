@@ -3,6 +3,7 @@ package org.transaction.entities;
 import jakarta.persistence.*;
 import jakarta.validation.constraints.NotNull;
 
+import java.time.LocalDate;
 import java.util.Date;
 
 @Entity
@@ -14,39 +15,44 @@ public class Transaction {
     private Long id;
 
     @NotNull
-    private String type;
+    @Enumerated(EnumType.STRING)
+    private TypeEnum type;
     @NotNull
-    private String category;
+    @Enumerated(EnumType.STRING)
+    private CategotyEnum category;
     @NotNull
-    private Date date;
+    private LocalDate date;
     @NotNull
     private String description;
+
+    @NotNull
+    private Double amount;
 
     public Long getId() {
         return id;
     }
 
-    public String getType() {
+    public TypeEnum getType() {
         return type;
     }
 
-    public void setType(String type) {
+    public void setType(TypeEnum type) {
         this.type = type;
     }
 
-    public String getCategory() {
+    public CategotyEnum getCategory() {
         return category;
     }
 
-    public void setCategory(String category) {
+    public void setCategory(CategotyEnum category) {
         this.category = category;
     }
 
-    public Date getDate() {
+    public LocalDate getDate() {
         return date;
     }
 
-    public void setDate(Date date) {
+    public void setDate(LocalDate date) {
         this.date = date;
     }
 
@@ -56,5 +62,13 @@ public class Transaction {
 
     public void setDescription(String description) {
         this.description = description;
+    }
+
+    public Double getAmount() {
+        return amount;
+    }
+
+    public void setAmount(Double amount) {
+        this.amount = amount;
     }
 }

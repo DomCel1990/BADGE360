@@ -1,0 +1,43 @@
+.botton-primary {
+  border: none;
+  background-color: rgb(30, 106, 177);
+  padding: 10px 20px 10px 20px;
+  cursor: pointer;
+  color: rgb(212, 181, 42);
+  font-weight: bold;
+  border-radius: 4px;
+}
+
+input,
+select {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+label {
+  font-weight: bold;
+}
+
+.container-input {
+  display: grid;
+  width: 100% !important;
+}
+
+:host {
+  display: block;
+  width: 100%;
+  flex: 1 1 auto;
+}
+
+form {
+  display: grid;
+  gap: 1rem;
+  width: 100%;
+  max-width: 40%;
+  margin: 0 auto;
+  margin-top: 20px;
+  padding: 20px;
+  box-sizing: border-box;
+  box-shadow: -1px 0px 5px #c0bdbd;
+}

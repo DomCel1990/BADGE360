@@ -1,0 +1,34 @@
+<div style="padding: 1rem; display: grid; gap: 15px">
+  @if(result_data$ | async; as results) {
+
+  <div class="card-container">
+    @for (result of results.resultData; track $index) {
+    <app-card class="card" [resultDataElement]="result" />
+    }
+  </div>
+
+  }
+
+  <app-filter (formEmitter)="onFormEmitter($event)" />
+
+  <div style="display: flex; margin-top: 1rem; gap: 1%">
+
+    @if(pie_data$ | async; as data) {
+      <div style="width: 50%; box-shadow: -1px 0px 5px #c0bdbd">
+        <app-pie-chart [pieData]="data" />
+      </div>
+
+    }
+
+    @if(bar_data$ | async; as dataEl) {
+      <div style="width: 50%; box-shadow: -1px 0px 5px #c0bdbd">
+        <app-barchart [data]="dataEl" />
+      </div>
+    }
+  </div>
+
+  @if (all_data$ | async; as table_data) {
+
+      <app-table [data]="table_data"/>
+  }
+</div>

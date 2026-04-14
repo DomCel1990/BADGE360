@@ -1,0 +1,18 @@
+span {
+  font-size: 20px;
+  font-weight: bold;
+  color: rgb(165, 175, 16);
+  display: inline-block;
+  width: 100%;
+  padding: 10px;
+  box-sizing: border-box;
+  cursor: pointer;
+}
+
+span:hover {
+  background-color: rgb(80, 122, 158);
+}
+
+.active {
+  background-color: rgb(80, 122, 158);
+}

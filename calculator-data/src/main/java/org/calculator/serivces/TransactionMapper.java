@@ -12,6 +12,7 @@ public class TransactionMapper {
         entity.setAmount(dto.amount());
         entity.setDate(dto.date());
         entity.setType(dto.type());
+        entity.setCategory(dto.category());
         return entity;
     }
 }

@@ -1,0 +1,22 @@
+.card-wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+    padding: 1rem;
+    background-color: #fff;
+    border-radius: 4px;
+    box-shadow: -1px 0px 5px #c0bdbd;
+}
+
+.card-title {
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 0.5rem;
+}
+
+.card-value {
+    font-size: 30px;
+    font-weight: bold;
+    color: #000;
+}

@@ -1,0 +1,14 @@
+.d3-tip {
+  padding: 6px 10px;
+  border-radius: 4px;
+  font-size: 13px;
+  pointer-events: none;
+  text-align: center;
+  color: rgb(0, 0, 0) ;
+  background-color: rgba(153, 142, 142, 0.438);
+}
+
+.totalEntry {
+  font-weight: bold;
+  color: red;
+}
